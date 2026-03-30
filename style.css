@@ -1,0 +1,191 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Top bar */
+.uzum-header1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:8px 40px;
+    background:#f5f5f5;
+    font-size:14px;
+}
+
+.uzum-header-1 span{
+    margin-right:20px;
+}
+
+.uzum-header-1 span{
+    margin-left:20px;
+}
+
+/* Main header */
+.uzum-header2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.uzum-logo{
+    font-size:26px;
+    font-weight:bold;
+    color:#7a2cff;
+}
+
+.uzum-katalog{
+    background:plum;
+    padding:10px 18px;
+    border-radius:8px;
+    margin-left:20px;
+}
+
+.uzum-search{
+    flex:1;
+    margin:0 30px;
+}
+
+.uzum-search input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.uzum-user-menu span{
+    margin-left:20px;
+    cursor:pointer;
+}
+
+/* Navigation */
+.uzum-nav{
+    display:flex;
+    gap:25px;
+    padding:12px 40px;
+    border-top:1px solid #eee;
+    border-bottom:1px solid #eee;
+    font-size:15px;
+}
+
+.uzum-nav a{
+    text-decoration:none;
+    color:#333;
+}
+/* arzon narxlar  */
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.tovar {
+    display: flex;
+
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 10px;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Rasm qismi */
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  background: #f9f9f9;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.badge {
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  color: white;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 0 4px 4px 0;
+}
+
+.eksklyuziv { background-color: #7000ff; }
+.aksiya { background-color: #ff0055; }
+
+/* Ma'lumotlar qismi */
+.product-title {
+  font-size: 14px;
+  font-weight: 400;
+  height: 40px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.rating {
+  font-size: 12px;
+  color: #777;
+}
+
+.monthly-payment {
+  background: #ffff00;
+  display: inline-block;
+  padding: 2px 5px;
+  font-size: 11px;
+  border-radius: 4px;
+  margin: 8px 0;
+}
+
+.price-container {
+  margin-top: 5px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  font-size: 12px;
+  color: #999;
+}
+
+.current-price {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Tugmalar */
+.wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cart-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
